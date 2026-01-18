@@ -1,0 +1,7 @@
+{
+  "name": "PayMate - Secure Payments Clone",
+  "description": "A high-fidelity PayPal-inspired fintech dashboard featuring peer-to-peer transfers, transaction history, wallet management, and AI-powered financial insights using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
